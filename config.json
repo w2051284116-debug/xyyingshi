@@ -1,0 +1,25 @@
+{
+  "spider": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/jar/custom_spider.jar",
+  "wallpaper": "https://picsum.photos/1280/720",
+  "sites": [
+    {
+      "key": "豆瓣",
+      "name": "豆瓣热播 (仅展示排行)",
+      "type": 3,
+      "api": "csp_Douban",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "AppYsV2",
+      "name": "测试资源源",
+      "type": 3,
+      "api": "csp_AppYsV2",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://www.tvbox.com/api.php/provide/vod/"
+    }
+  ]
+}
