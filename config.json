@@ -1,10 +1,10 @@
 {
-  "spider": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/jar/custom_spider.jar",
-  "wallpaper": "https://picsum.photos/1280/720",
+  "spider": "https://raw.kkgithub.com/w2051284116-debug/xyyingshi/refs/heads/main/config.json",
+  "wallpaper": "https://bing.img.run/1920x1080.php",
   "sites": [
     {
       "key": "豆瓣",
-      "name": "豆瓣热播 (仅展示排行)",
+      "name": "🔍┃豆瓣┃热播",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
@@ -12,14 +12,32 @@
       "filterable": 1
     },
     {
-      "key": "AppYsV2",
-      "name": "测试资源源",
+      "key": "saomiao",
+      "name": "📸┃扫描┃资源",
       "type": 3,
       "api": "csp_AppYsV2",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://www.tvbox.com/api.php/provide/vod/"
+      "ext": "https://www.saomiao.tv/api.php/provide/vod/"
+    },
+    {
+      "key": "zhaoziyuan",
+      "name": "🧲┃找资┃云盘",
+      "type": 3,
+      "api": "csp_Zhaoziyuan",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "你的阿里云盘Token(可选)"
+    }
+  ],
+  "lives": [
+    {
+      "name": "点播直播",
+      "type": 0,
+      "url": "https://mirror.ghproxy.com/https://raw.githubusercontent.com/ssili126/tv/main/itvlist.txt",
+      "playerType": 1
     }
   ]
 }
